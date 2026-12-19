@@ -1,0 +1,73 @@
+[
+  {
+    "target_name": "esp8266",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp8266",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp8266",
+    "elf": ".pio/build/esp8266/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduinoespressif8266/tools/sdk/ld/eagle.flash.4m2m.ld",
+    "map_file": ".pio/build/esp8266/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": ".pio/build/esp8266/ld /home/runner/.platformio/packages/framework-arduinoespressif8266/tools/sdk/ld",
+    "skip_sections": ""
+  },
+  {
+    "target_name": "esp32",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp32",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp32",
+    "elf": ".pio/build/esp32/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/ld/memory.ld /home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32/ld/sections.ld",
+    "map_file": ".pio/build/esp32/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": "",
+    "skip_sections": ".dram0.heap_start",
+    "partition_table": ".pio/build/esp32/partitions.bin"
+  },
+  {
+    "target_name": "esp32s2",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp32s2",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp32s2",
+    "elf": ".pio/build/esp32s2/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s2/ld/memory.ld /home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s2/ld/sections.ld",
+    "map_file": ".pio/build/esp32s2/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": "",
+    "skip_sections": ".dram0.heap_start",
+    "partition_table": ".pio/build/esp32s2/partitions.bin"
+  },
+  {
+    "target_name": "esp32solo",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp32solo",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp32solo",
+    "elf": ".pio/build/esp32solo/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduino-solo1/tools/sdk/esp32/ld/memory.ld /home/runner/.platformio/packages/framework-arduino-solo1/tools/sdk/esp32/ld/sections.ld",
+    "map_file": ".pio/build/esp32solo/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": "",
+    "skip_sections": ".dram0.heap_start",
+    "partition_table": ".pio/build/esp32solo/partitions.bin"
+  },
+  {
+    "target_name": "esp32c3",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp32c3",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp32c3",
+    "elf": ".pio/build/esp32c3/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32c3/ld/memory.ld /home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32c3/ld/sections.ld",
+    "map_file": ".pio/build/esp32c3/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": "",
+    "skip_sections": ".dram0.heap_start",
+    "partition_table": ".pio/build/esp32c3/partitions.bin"
+  },
+  {
+    "target_name": "esp32s3",
+    "setup_cmd": "pip install platformio==6.1.19 css_html_js_minify && pio pkg install -e esp32s3",
+    "build_cmd": "PLATFORMIO_BUILD_FLAGS='-Wl,-Map,${BUILD_DIR}/firmware.map' pio run -e esp32s3",
+    "elf": ".pio/build/esp32s3/firmware.elf",
+    "ld": "/home/runner/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/ld/memory.ld",
+    "map_file": ".pio/build/esp32s3/firmware.map",
+    "linker_vars": "",
+    "ld_include_dirs": "",
+    "skip_sections": ".dram0.heap_start",
+    "partition_table": ".pio/build/esp32s3/partitions.bin"
+  }
+]
